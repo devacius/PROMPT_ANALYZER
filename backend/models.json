@@ -1,0 +1,18 @@
+{
+  "version": "1",
+  "models": {
+    "gpt-4o": {"context_window":128000,"max_output":16384,"encoding":"o200k_base","method":"local","input_usd_per_million":2.5,"source":"https://developers.openai.com/api/docs/models/gpt-4o"},
+    "gpt-3.5-turbo": {"context_window":4096,"encoding":"cl100k_base","method":"local"},
+    "gpt-3.5-turbo-16k": {"context_window":16385,"encoding":"cl100k_base","method":"local"},
+    "gpt-4": {"context_window":8192,"encoding":"cl100k_base","method":"local"},
+    "gpt-4-32k": {"context_window":32768,"encoding":"cl100k_base","method":"local"},
+    "claude-1": {"context_window":9000,"encoding":"cl100k_base","method":"proxy"},
+    "claude-2": {"context_window":100000,"encoding":"cl100k_base","method":"proxy"},
+    "claude-3-haiku": {"context_window":200000,"encoding":"cl100k_base","method":"proxy"},
+    "claude-3-sonnet": {"context_window":200000,"encoding":"cl100k_base","method":"proxy"},
+    "claude-3-opus": {"context_window":200000,"encoding":"cl100k_base","method":"proxy"},
+    "gemini-pro": {"context_window":32000,"encoding":"cl100k_base","method":"proxy"},
+    "gemini-1.5-pro": {"context_window":1000000,"encoding":"cl100k_base","method":"proxy"},
+    "gemini-1.5-flash": {"context_window":1000000,"encoding":"cl100k_base","method":"proxy"}
+  }
+}

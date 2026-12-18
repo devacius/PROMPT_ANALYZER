@@ -1,0 +1,12 @@
+{
+  "before": {
+    "prompt": "Answer in the user’s language. Cite evidence. नमस्ते 👋",
+    "retrieval": "Invoice 1042: paid.",
+    "tools": "[{\"name\":\"lookup_invoice\",\"parameters\":{\"type\":\"object\"}}]"
+  },
+  "after": {
+    "prompt": "Answer in the user’s language. Cite evidence. नमस्ते 👋",
+    "retrieval": "Invoice 1042: paid. Invoice 1043: pending. Invoice 1044: declined. Flag contradictory evidence and include the relevant reference.",
+    "tools": "[{\"name\":\"lookup_invoice\",\"parameters\":{\"type\":\"object\"}}]"
+  }
+}
