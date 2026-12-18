@@ -1,42 +1,22 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-}
-
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
-}
+main { max-width: 68rem; margin: 0 auto; padding: 1.5rem; }
+h1 { font-size: 2.3rem; font-weight: 700; }
+h2, legend { font-size: 1.2rem; font-weight: 650; }
+.columns { display: flex; flex-wrap: wrap; gap: 1rem; margin: 1rem 0; }
+.columns > * { flex: 1 1 20rem; min-width: 0; }
+fieldset, section { border: 1px solid #94a3b8; padding: .9rem; border-radius: .5rem; }
+.settings { display: flex; flex-wrap: wrap; gap: .7rem 1rem; align-items: end; margin-top: 1rem; }
+label { display: block; margin-top: .5rem; }
+input:not([type=checkbox]), select, textarea { display: block; border: 1px solid #94a3b8; color: inherit; background: inherit; border-radius: .3rem; padding: .35rem .5rem; }
+input[type=number] { max-width: 10rem; }
+textarea { width: 100%; resize: vertical; }
+button { border-radius: .35rem; background: #1649a7; color: white; padding: .4rem .75rem; }
+button:disabled { opacity: .6; }
+dl div { display: flex; justify-content: space-between; gap: .5rem; padding: .25rem 0; }
+dd { font-variant-numeric: tabular-nums; text-align: right; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 10rem; overflow: auto; }
+footer { margin-top: 1rem; font-size: .9rem; }
+footer a { text-decoration: underline; }
+[role=alert] { border-left: .3rem solid #b91c1c; padding-left: .5rem; margin-top: 1rem; }
+body { display: block; }
+main { width: 100%; }
+button[type=submit], .settings button { background: #1649a7; color: #fff; }
